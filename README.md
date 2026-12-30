@@ -8,6 +8,10 @@ A side road can touch a highway on the map while the routing graph still treats 
 
 > **Start here** — Install the plugin ZIP unopened. Extract the Baitadi ZIP into a separate folder. To see the results immediately, open `Baitadi_review.qgz` in QGIS and explore its eight spatial bookmarks.
 
+## How road repair works
+
+![GalliMaps road repair workflow from OSM matching through GIS review and export](./diagram.png)
+
 ## Install and run the Baitadi example
 
 Use **QGIS 3.40** in a fresh profile if an older version of the plugin is installed. The V7.1 package targets QGIS 3.40–3.99. The benchmark used QGIS 3.40.6 on Linux.

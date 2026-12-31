@@ -2,7 +2,7 @@
 
 **A QGIS plugin for the GIS team** to align road vectors with OpenStreetMap (OSM), repair verified routing junctions and review uncertain connections across Nepal.
 
-[Download the V7.1 plugin](./GalliMaps_Nepal_Road_Repair_7.1.0.zip?raw=true) · [Download the Baitadi project](./GalliMaps_Baitadi_GPS_7.1.zip?raw=true) · [Read the benchmark PDF](./GalliMaps_GPS_Benchmark_7.1.pdf)
+[Download the V7.1 plugin](./Nepal_Road_Repair_7.1.0.zip?raw=true) · [Download the Baitadi project](./GalliMaps_Baitadi_GPS_7.1.zip?raw=true) · [Read the benchmark PDF](./GalliMaps_GPS_Benchmark_7.1.pdf)
 
 A side road can touch a highway on the map while the routing graph still treats it as a dead end. Nepal Road Repair checks shared nodes, separates map geometry from routing edges and leaves uncertain connections for an engineer to inspect.
 
